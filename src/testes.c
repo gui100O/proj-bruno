@@ -1,5 +1,93 @@
+/**
+ * @file testes.c
+ * @brief Programa com 12 testes de lógica de um sistema de vendas.
+ *
+ * Este arquivo reúne testes relacionados a vendas, estoque,
+ * cadastro de clientes, pagamentos, descontos e fechamento de caixa.
+ *
+ * Cada teste executa uma situação e verifica se o resultado
+ * obtido corresponde ao resultado esperado.
+ *
+ * @note Os testes simulam regras utilizando variáveis e
+ * estruturas condicionais.
+ */
 #include <stdio.h>
 
+/**
+ * @brief Executa os 12 testes de lógica do projeto.
+ *
+ * Inicializa as variáveis utilizadas em cada teste,
+ * executa as situações propostas e compara os resultados
+ * obtidos com os resultados esperados.
+ *
+ *  * Ao final, apresenta a quantidade de testes aprovados.
+ *
+ * @par Teste 1 - CT-RF004-01: Registrar venda simples
+ * Verifica se a venda de 2 camisetas, com estoque inicial de
+ * 10 unidades, gera o total de R$ 119,80 e reduz o estoque
+ * para 8 unidades.
+ *
+ * @par Teste 2 - CT-RF004-03: Venda maior que o estoque
+ * Verifica se uma tentativa de vender 5 unidades, quando
+ * existem apenas 3 em estoque, é bloqueada sem alterar
+ * a quantidade disponível.
+ * 
+ * @par Teste 3 - CT-RF004-04: Vender todo o estoque
+ * Verifica a venda das 3 unidades disponíveis, o estoque final
+ * igual a zero e a ativação do alerta de estoque mínimo.
+ * 
+ * @par Teste 4 - CT-RF005-01: Alerta de estoque baixo
+ * Verifica se a redução do estoque de 6 para 5 unidades
+ * ativa o alerta ao atingir a quantidade mínima configurada.
+ * 
+ * @par Teste 5 - CT-RF006-03: CPF inválido
+ * Verifica se o CPF 111.111.111-11 é rejeitado por conter
+ * números repetidos.
+ * Esta simulação não valida os dígitos verificadores oficiais.
+ * 
+ * @par Teste 6 - CT-RF013-01: Pagamento em dinheiro com troco
+ * Verifica o cálculo do troco em uma venda de R$ 119,80
+ * paga com R$ 150,00.
+ * O resultado esperado é R$ 30,20.
+ * 
+ * @par Teste 7 - CT-RF013-03: Parcelamento no cartão de crédito
+ * Verifica a divisão de R$ 119,80 em três parcelas.
+ * O resultado esperado é R$ 39,93 + R$ 39,93 + R$ 39,94,
+ * distribuindo o centavo restante na última parcela.
+ * 
+ * @par Teste 8 - CT-RF014-04: Desconto acima do limite sem gerente
+ * Verifica se um desconto de 20%, acima do limite permitido
+ * de 10%, é bloqueado quando não existe autorização do gerente.
+ * O valor da venda deve permanecer em R$ 200,00.
+ * 
+ * @par Teste 9 - CT-RF015-04: Fechar caixa com divergência
+ * Verifica o cálculo do saldo esperado de R$ 199,80 e a
+ * diferença de -R$ 10,00 em relação ao valor contado
+ * pelo funcionário no fechamento do caixa.
+ * 
+ * @par Teste 10 - CT-RF020-01: Calcular preço com margem de lucro
+ * Verifica o cálculo do preço de venda de um produto com
+ * custo de R$ 40,00 e margem de lucro de 50%.
+ * O resultado esperado é R$ 60,00.
+ * 
+ * @par Teste 11 - CT-RF021-02: Aplicar desconto e imposto
+ * Verifica o cálculo de uma venda de R$ 200,00 com desconto
+ * de R$ 20,00 e aplicação de imposto de 10%.
+ * O resultado final esperado é R$ 198,00.
+ * 
+ * @par Teste 12 - CT-RF023-05: Remoção maior que o estoque
+ * Verifica se uma tentativa de remover 6 unidades, quando
+ * existem apenas 4 em estoque, é bloqueada.
+ * A quantidade disponível deve permanecer em 4 unidades.
+ * 
+ * 
+ * 
+ * 
+ * 
+ * 
+ * 
+ * @return 0 quando o programa termina normalmente.
+ */
 int main() {
     int estoque, estoque_minimo, qtd, vendeu, alerta;
     int centavos, parcela, ultima;
