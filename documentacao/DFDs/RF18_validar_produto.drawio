@@ -1,0 +1,143 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="RF018-p1" name="Fluxo válido">
+    <mxGraphModel dx="1776" dy="1252" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#000000;" value="RF018 - Validar Produto (Fluxo válido)" vertex="1">
+          <mxGeometry height="30" width="1000" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p1-P1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="1. Validar dados obrigatórios do produto" vertex="1">
+          <mxGeometry height="150" width="190" x="415" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p1-P2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="2. Disponibilizar produto para venda" vertex="1">
+          <mxGeometry height="150" width="190" x="795" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p1-P3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="3. Confirmar validação" vertex="1">
+          <mxGeometry height="150" width="190" x="1175" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p1-AT" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Estoquista" vertex="1">
+          <mxGeometry height="90" width="180" x="40" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p1-AB" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Estoquista" vertex="1">
+          <mxGeometry height="90" width="180" x="1560" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p1-S1" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Produtos" vertex="1">
+          <mxGeometry height="90" width="230" x="395" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p1-S2" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Variações de produto" vertex="1">
+          <mxGeometry height="90" width="230" x="395" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p1-AT-mark" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="519" as="sourcePoint" />
+            <mxPoint x="66" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RF018-p1-AB-mark" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1560" y="519" as="sourcePoint" />
+            <mxPoint x="1586" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RF018-p1-e1" edge="1" parent="1" source="RF018-p1-AT" target="RF018-p1-P1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Solicitação de&#10;validação do produto&#10;(SKU)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p1-e2" edge="1" parent="1" source="RF018-p1-P1" target="RF018-p1-S1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.332;exitY=0;exitDx=0;exitDy=0;entryX=0.222;entryY=1;entryDx=0;entryDy=0;" value="Consulta produto">
+          <mxGeometry relative="1" as="geometry" y="-16">
+            <Array as="points">
+              <mxPoint x="462" y="355" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RF018-p1-e3" edge="1" parent="1" source="RF018-p1-S1" target="RF018-p1-P1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.668;entryY=0;entryDx=0;entryDy=0;" value="Dados do produto:&#10;nome, categoria,&#10;preços, estoque&#10;mínimo e status">
+          <mxGeometry relative="1" as="geometry" y="-39">
+            <Array as="points">
+              <mxPoint x="526" y="285" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RF018-p1-e4" edge="1" parent="1" source="RF018-p1-P1" target="RF018-p1-S2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.332;exitY=1;exitDx=0;exitDy=0;entryX=0.361;entryY=0;entryDx=0;entryDy=0;" value="Consulta variações&#10;do produto">
+          <mxGeometry relative="1" as="geometry" y="69" />
+        </mxCell>
+        <mxCell id="RF018-p1-e5" edge="1" parent="1" source="RF018-p1-S2" target="RF018-p1-P1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.639;exitY=0;exitDx=0;exitDy=0;entryX=0.668;entryY=1;entryDx=0;entryDy=0;" value="Variações&#10;cadastradas (tamanho&#10;e cor)">
+          <mxGeometry relative="1" as="geometry" y="75" />
+        </mxCell>
+        <mxCell id="RF018-p1-e6" edge="1" parent="1" source="RF018-p1-P1" target="RF018-p1-P2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Dados obrigatórios&#10;válidos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p1-e7" edge="1" parent="1" source="RF018-p1-P2" target="RF018-p1-S1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.778;entryY=1;entryDx=0;entryDy=0;" value="Atualização do&#10;status: ativo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p1-e8" edge="1" parent="1" source="RF018-p1-P2" target="RF018-p1-P3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Produto disponível&#10;para venda">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p1-e9" edge="1" parent="1" source="RF018-p1-P3" target="RF018-p1-AB" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Confirmação de&#10;validação (produto&#10;validado com&#10;sucesso)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="RF018-p2" name="Fluxo inválido">
+    <mxGraphModel dx="1776" dy="1252" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#000000;" value="RF018 - Validar Produto (Fluxo inválido)" vertex="1">
+          <mxGeometry height="30" width="1000" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p2-P1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="1. Validar dados obrigatórios do produto" vertex="1">
+          <mxGeometry height="150" width="190" x="415" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p2-P2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="2. Emitir mensagem de erro" vertex="1">
+          <mxGeometry height="150" width="190" x="795" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p2-AT" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Estoquista" vertex="1">
+          <mxGeometry height="90" width="180" x="40" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p2-AB" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Estoquista" vertex="1">
+          <mxGeometry height="90" width="180" x="1180" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p2-S1" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Produtos" vertex="1">
+          <mxGeometry height="90" width="230" x="395" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p2-S2" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Variações de produto" vertex="1">
+          <mxGeometry height="90" width="230" x="395" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p2-AT-mark" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="519" as="sourcePoint" />
+            <mxPoint x="66" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RF018-p2-AB-mark" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1180" y="519" as="sourcePoint" />
+            <mxPoint x="1206" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RF018-p2-e1" edge="1" parent="1" source="RF018-p2-AT" target="RF018-p2-P1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Solicitação de&#10;validação do produto&#10;(SKU)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p2-e2" edge="1" parent="1" source="RF018-p2-P1" target="RF018-p2-S1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.332;exitY=0;exitDx=0;exitDy=0;entryX=0.361;entryY=1;entryDx=0;entryDy=0;" value="Consulta produto">
+          <mxGeometry relative="1" as="geometry" y="-62" />
+        </mxCell>
+        <mxCell id="RF018-p2-e3" edge="1" parent="1" source="RF018-p2-S1" target="RF018-p2-P1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.639;exitY=1;exitDx=0;exitDy=0;entryX=0.668;entryY=0;entryDx=0;entryDy=0;" value="Dados do produto:&#10;nome, categoria,&#10;preços, estoque&#10;mínimo e status">
+          <mxGeometry relative="1" as="geometry" y="-65" />
+        </mxCell>
+        <mxCell id="RF018-p2-e4" edge="1" parent="1" source="RF018-p2-P1" target="RF018-p2-S2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.332;exitY=1;exitDx=0;exitDy=0;entryX=0.361;entryY=0;entryDx=0;entryDy=0;" value="Consulta variações&#10;do produto">
+          <mxGeometry relative="1" as="geometry" y="69" />
+        </mxCell>
+        <mxCell id="RF018-p2-e5" edge="1" parent="1" source="RF018-p2-S2" target="RF018-p2-P1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.639;exitY=0;exitDx=0;exitDy=0;entryX=0.668;entryY=1;entryDx=0;entryDy=0;" value="Variações&#10;cadastradas (tamanho&#10;e cor)">
+          <mxGeometry relative="1" as="geometry" y="75" />
+        </mxCell>
+        <mxCell id="RF018-p2-e6" edge="1" parent="1" source="RF018-p2-P1" target="RF018-p2-P2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Dados obrigatórios&#10;ausentes ou&#10;inválidos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF018-p2-e7" edge="1" parent="1" source="RF018-p2-P2" target="RF018-p2-AB" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Mensagem de erro:&#10;&quot;Dados obrigatórios&#10;inválidos&quot; (produto&#10;não disponibilizado)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

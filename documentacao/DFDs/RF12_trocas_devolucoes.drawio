@@ -1,0 +1,215 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="RF012-p1" name="Produto em condição de revenda">
+    <mxGraphModel dx="1776" dy="1252" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2180" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#000000;" value="RF012 - Gerenciar Trocas e Devoluções (Produto em condição de revenda)" vertex="1">
+          <mxGeometry height="30" width="1000" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p1-P1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="1. Consultar venda de origem" vertex="1">
+          <mxGeometry height="150" width="190" x="415" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p1-P2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="2. Registrar troca ou devolução" vertex="1">
+          <mxGeometry height="150" width="190" x="795" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p1-P3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="3. Retornar produto ao estoque" vertex="1">
+          <mxGeometry height="150" width="190" x="1175" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p1-P4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="4. Emitir comprovante da operação" vertex="1">
+          <mxGeometry height="150" width="190" x="1555" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p1-AT" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Vendedor / Gerente" vertex="1">
+          <mxGeometry height="90" width="180" x="40" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p1-AB" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Vendedor / Gerente" vertex="1">
+          <mxGeometry height="90" width="180" x="1940" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p1-S1" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Vendas" vertex="1">
+          <mxGeometry height="90" width="230" x="395" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p1-S2" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Trocas e devoluções" vertex="1">
+          <mxGeometry height="90" width="230" x="775" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p1-S3" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Variações de produto" vertex="1">
+          <mxGeometry height="90" width="230" x="965" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p1-S4" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Movimentações de estoque" vertex="1">
+          <mxGeometry height="90" width="230" x="1345" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p1-AT-mark" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="519" as="sourcePoint" />
+            <mxPoint x="66" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RF012-p1-AB-mark" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1940" y="519" as="sourcePoint" />
+            <mxPoint x="1966" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RF012-p1-e1" edge="1" parent="1" source="RF012-p1-AT" target="RF012-p1-P1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Solicitação de troca&#10;ou devolução: venda&#10;de origem, variação,&#10;motivo e condição do&#10;produto (revenda)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p1-e2" edge="1" parent="1" source="RF012-p1-P1" target="RF012-p1-S1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.332;exitY=0;exitDx=0;exitDy=0;entryX=0.361;entryY=1;entryDx=0;entryDy=0;" value="Consulta venda">
+          <mxGeometry relative="1" as="geometry" y="-56" />
+        </mxCell>
+        <mxCell id="RF012-p1-e3" edge="1" parent="1" source="RF012-p1-S1" target="RF012-p1-P1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.639;exitY=1;exitDx=0;exitDy=0;entryX=0.668;entryY=0;entryDx=0;entryDy=0;" value="Dados da venda">
+          <mxGeometry relative="1" as="geometry" y="-56" />
+        </mxCell>
+        <mxCell id="RF012-p1-e4" edge="1" parent="1" source="RF012-p1-P1" target="RF012-p1-P2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Venda localizada e&#10;produto em condição&#10;de revenda">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p1-e5" edge="1" parent="1" source="RF012-p1-P2" target="RF012-p1-S2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="Gravação da troca ou&#10;devolução: motivo,&#10;crédito, estorno e&#10;data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p1-e6" edge="1" parent="1" source="RF012-p1-P2" target="RF012-p1-P3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Produto em condição&#10;de revenda">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p1-e7" edge="1" parent="1" source="RF012-p1-P3" target="RF012-p1-S3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.332;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="Atualização da&#10;quantidade: retorno&#10;do produto e baixa&#10;do produto de troca&#10;(se houver)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p1-e8" edge="1" parent="1" source="RF012-p1-P3" target="RF012-p1-S4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.668;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="Registro das&#10;movimentações:&#10;devolução e saída da&#10;troca (se houver)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p1-e9" edge="1" parent="1" source="RF012-p1-P3" target="RF012-p1-P4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Troca ou devolução&#10;concluída e estoque&#10;atualizado">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p1-e10" edge="1" parent="1" source="RF012-p1-P4" target="RF012-p1-AB" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Comprovante da troca&#10;ou devolução">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="RF012-p2" name="Produto sem condição de revenda">
+    <mxGraphModel dx="1776" dy="1252" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2180" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#000000;" value="RF012 - Gerenciar Trocas e Devoluções (Produto sem condição de revenda (perda))" vertex="1">
+          <mxGeometry height="30" width="1000" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p2-P1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="1. Consultar venda de origem" vertex="1">
+          <mxGeometry height="150" width="190" x="415" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p2-P2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="2. Registrar troca ou devolução" vertex="1">
+          <mxGeometry height="150" width="190" x="795" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p2-P3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="3. Registrar produto como perda" vertex="1">
+          <mxGeometry height="150" width="190" x="1175" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p2-P4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="4. Emitir comprovante da operação" vertex="1">
+          <mxGeometry height="150" width="190" x="1555" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p2-AT" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Vendedor / Gerente" vertex="1">
+          <mxGeometry height="90" width="180" x="40" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p2-AB" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Vendedor / Gerente" vertex="1">
+          <mxGeometry height="90" width="180" x="1940" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p2-S1" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Vendas" vertex="1">
+          <mxGeometry height="90" width="230" x="395" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p2-S2" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Trocas e devoluções" vertex="1">
+          <mxGeometry height="90" width="230" x="775" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p2-S3" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Movimentações de estoque" vertex="1">
+          <mxGeometry height="90" width="230" x="1155" y="785" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p2-AT-mark" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="519" as="sourcePoint" />
+            <mxPoint x="66" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RF012-p2-AB-mark" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1940" y="519" as="sourcePoint" />
+            <mxPoint x="1966" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RF012-p2-e1" edge="1" parent="1" source="RF012-p2-AT" target="RF012-p2-P1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Solicitação de troca&#10;ou devolução: venda&#10;de origem, variação,&#10;motivo e condição do&#10;produto (sem&#10;revenda)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p2-e2" edge="1" parent="1" source="RF012-p2-P1" target="RF012-p2-S1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.332;exitY=0;exitDx=0;exitDy=0;entryX=0.361;entryY=1;entryDx=0;entryDy=0;" value="Consulta venda">
+          <mxGeometry relative="1" as="geometry" y="-56" />
+        </mxCell>
+        <mxCell id="RF012-p2-e3" edge="1" parent="1" source="RF012-p2-S1" target="RF012-p2-P1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.639;exitY=1;exitDx=0;exitDy=0;entryX=0.668;entryY=0;entryDx=0;entryDy=0;" value="Dados da venda">
+          <mxGeometry relative="1" as="geometry" y="-56" />
+        </mxCell>
+        <mxCell id="RF012-p2-e4" edge="1" parent="1" source="RF012-p2-P1" target="RF012-p2-P2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Venda localizada e&#10;produto sem condição&#10;de revenda">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p2-e5" edge="1" parent="1" source="RF012-p2-P2" target="RF012-p2-S2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" value="Gravação da troca ou&#10;devolução: motivo,&#10;crédito, estorno e&#10;data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p2-e6" edge="1" parent="1" source="RF012-p2-P2" target="RF012-p2-P3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Produto sem condição&#10;de revenda">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p2-e7" edge="1" parent="1" source="RF012-p2-P3" target="RF012-p2-S3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" value="Registro da perda&#10;(ajuste): variação,&#10;quantidade e motivo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p2-e8" edge="1" parent="1" source="RF012-p2-P3" target="RF012-p2-P4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Perda registrada">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p2-e9" edge="1" parent="1" source="RF012-p2-P4" target="RF012-p2-AB" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Comprovante da troca&#10;ou devolução">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="RF012-p3" name="Fluxo inválido">
+    <mxGraphModel dx="1776" dy="1252" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#000000;" value="RF012 - Gerenciar Trocas e Devoluções (Fluxo inválido)" vertex="1">
+          <mxGeometry height="30" width="1000" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p3-P1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="1. Consultar venda de origem" vertex="1">
+          <mxGeometry height="150" width="190" x="415" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p3-P2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="2. Emitir mensagem de erro" vertex="1">
+          <mxGeometry height="150" width="190" x="795" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p3-AT" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Vendedor / Gerente" vertex="1">
+          <mxGeometry height="90" width="180" x="40" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p3-AB" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Vendedor / Gerente" vertex="1">
+          <mxGeometry height="90" width="180" x="1180" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p3-S1" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Vendas" vertex="1">
+          <mxGeometry height="90" width="230" x="395" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p3-AT-mark" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="519" as="sourcePoint" />
+            <mxPoint x="66" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RF012-p3-AB-mark" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1180" y="519" as="sourcePoint" />
+            <mxPoint x="1206" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RF012-p3-e1" edge="1" parent="1" source="RF012-p3-AT" target="RF012-p3-P1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Solicitação de troca&#10;ou devolução: venda&#10;de origem, variação,&#10;motivo e condição do&#10;produto">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p3-e2" edge="1" parent="1" source="RF012-p3-P1" target="RF012-p3-S1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.332;exitY=0;exitDx=0;exitDy=0;entryX=0.361;entryY=1;entryDx=0;entryDy=0;" value="Consulta venda">
+          <mxGeometry relative="1" as="geometry" y="-56" />
+        </mxCell>
+        <mxCell id="RF012-p3-e3" edge="1" parent="1" source="RF012-p3-S1" target="RF012-p3-P1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.639;exitY=1;exitDx=0;exitDy=0;entryX=0.668;entryY=0;entryDx=0;entryDy=0;" value="Venda não localizada&#10;ou produto não&#10;consta na venda">
+          <mxGeometry relative="1" as="geometry" y="-75" />
+        </mxCell>
+        <mxCell id="RF012-p3-e4" edge="1" parent="1" source="RF012-p3-P1" target="RF012-p3-P2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Venda ou produto&#10;inválido">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF012-p3-e5" edge="1" parent="1" source="RF012-p3-P2" target="RF012-p3-AB" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Mensagem de erro:&#10;&quot;Venda ou produto&#10;não localizado&quot;&#10;(operação não&#10;registrada)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

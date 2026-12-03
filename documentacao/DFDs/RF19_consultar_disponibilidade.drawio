@@ -1,0 +1,108 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="RF019-p1" name="Fluxo válido">
+    <mxGraphModel dx="1776" dy="1252" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#000000;" value="RF019 - Consultar Disponibilidade (Fluxo válido)" vertex="1">
+          <mxGeometry height="30" width="1000" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="RF019-p1-P1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="1. Consultar variação do produto" vertex="1">
+          <mxGeometry height="150" width="190" x="415" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF019-p1-P2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="2. Verificar e exibir disponibilidade" vertex="1">
+          <mxGeometry height="150" width="190" x="795" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF019-p1-AT" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Vendedor" vertex="1">
+          <mxGeometry height="90" width="180" x="40" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="RF019-p1-AB" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Vendedor" vertex="1">
+          <mxGeometry height="90" width="180" x="1180" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="RF019-p1-S1" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Variações de produto" vertex="1">
+          <mxGeometry height="90" width="230" x="395" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="RF019-p1-AT-mark" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="519" as="sourcePoint" />
+            <mxPoint x="66" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RF019-p1-AB-mark" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1180" y="519" as="sourcePoint" />
+            <mxPoint x="1206" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RF019-p1-e1" edge="1" parent="1" source="RF019-p1-AT" target="RF019-p1-P1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Consulta de&#10;disponibilidade:&#10;SKU, tamanho e cor">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF019-p1-e2" edge="1" parent="1" source="RF019-p1-P1" target="RF019-p1-S1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.332;exitY=0;exitDx=0;exitDy=0;entryX=0.361;entryY=1;entryDx=0;entryDy=0;" value="Consulta variação">
+          <mxGeometry relative="1" as="geometry" y="-65" />
+        </mxCell>
+        <mxCell id="RF019-p1-e3" edge="1" parent="1" source="RF019-p1-S1" target="RF019-p1-P1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.639;exitY=1;exitDx=0;exitDy=0;entryX=0.668;entryY=0;entryDx=0;entryDy=0;" value="Quantidade em&#10;estoque da variação">
+          <mxGeometry relative="1" as="geometry" y="-72" />
+        </mxCell>
+        <mxCell id="RF019-p1-e4" edge="1" parent="1" source="RF019-p1-P1" target="RF019-p1-P2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Variação localizada&#10;e quantidade em&#10;estoque">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF019-p1-e5" edge="1" parent="1" source="RF019-p1-P2" target="RF019-p1-AB" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Disponibilidade da&#10;variação (quantidade&#10;disponível)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="RF019-p2" name="Fluxo inválido">
+    <mxGraphModel dx="1776" dy="1252" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#000000;" value="RF019 - Consultar Disponibilidade (Fluxo inválido)" vertex="1">
+          <mxGeometry height="30" width="1000" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="RF019-p2-P1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="1. Consultar variação do produto" vertex="1">
+          <mxGeometry height="150" width="190" x="415" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF019-p2-P2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="2. Emitir mensagem de erro" vertex="1">
+          <mxGeometry height="150" width="190" x="795" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF019-p2-AT" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Vendedor" vertex="1">
+          <mxGeometry height="90" width="180" x="40" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="RF019-p2-AB" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Vendedor" vertex="1">
+          <mxGeometry height="90" width="180" x="1180" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="RF019-p2-S1" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Variações de produto" vertex="1">
+          <mxGeometry height="90" width="230" x="395" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="RF019-p2-AT-mark" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="519" as="sourcePoint" />
+            <mxPoint x="66" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RF019-p2-AB-mark" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1180" y="519" as="sourcePoint" />
+            <mxPoint x="1206" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RF019-p2-e1" edge="1" parent="1" source="RF019-p2-AT" target="RF019-p2-P1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Consulta de&#10;disponibilidade:&#10;SKU, tamanho e cor">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF019-p2-e2" edge="1" parent="1" source="RF019-p2-P1" target="RF019-p2-S1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.332;exitY=0;exitDx=0;exitDy=0;entryX=0.361;entryY=1;entryDx=0;entryDy=0;" value="Consulta variação">
+          <mxGeometry relative="1" as="geometry" y="-65" />
+        </mxCell>
+        <mxCell id="RF019-p2-e3" edge="1" parent="1" source="RF019-p2-S1" target="RF019-p2-P1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.639;exitY=1;exitDx=0;exitDy=0;entryX=0.668;entryY=0;entryDx=0;entryDy=0;" value="Variação não&#10;localizada">
+          <mxGeometry relative="1" as="geometry" y="-49" />
+        </mxCell>
+        <mxCell id="RF019-p2-e4" edge="1" parent="1" source="RF019-p2-P1" target="RF019-p2-P2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Variação inexistente">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF019-p2-e5" edge="1" parent="1" source="RF019-p2-P2" target="RF019-p2-AB" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Mensagem de erro:&#10;&quot;Variação não&#10;localizada&quot;&#10;(consulta não&#10;realizada)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

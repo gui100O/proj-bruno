@@ -1,0 +1,76 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="RF008-p1" name="Fluxo único">
+    <mxGraphModel dx="1776" dy="1252" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2180" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#000000;" value="RF008 - Gerar Relatório de Vendas" vertex="1">
+          <mxGeometry height="30" width="1000" x="20" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="RF008-p1-P1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="1. Consultar vendas do período" vertex="1">
+          <mxGeometry height="150" width="190" x="415" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF008-p1-P2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="2. Calcular valor total e produtos mais vendidos" vertex="1">
+          <mxGeometry height="150" width="190" x="795" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF008-p1-P3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="3. Calcular desempenho por funcionário" vertex="1">
+          <mxGeometry height="150" width="190" x="1175" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF008-p1-P4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontSize=13;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="4. Gerar relatório de vendas" vertex="1">
+          <mxGeometry height="150" width="190" x="1555" y="425" as="geometry" />
+        </mxCell>
+        <mxCell id="RF008-p1-AT" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Gerente" vertex="1">
+          <mxGeometry height="90" width="180" x="40" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="RF008-p1-AB" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Gerente" vertex="1">
+          <mxGeometry height="90" width="180" x="1940" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="RF008-p1-S1" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Vendas" vertex="1">
+          <mxGeometry height="90" width="230" x="395" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="RF008-p1-S2" parent="1" style="html=1;dashed=0;whiteSpace=wrap;shape=partialRectangle;right=0;fontSize=14;fontStyle=1;strokeColor=#000000;fillColor=#FFFFFF;fontColor=#000000;" value="Funcionários" vertex="1">
+          <mxGeometry height="90" width="230" x="1155" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="RF008-p1-AT-mark" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="40" y="519" as="sourcePoint" />
+            <mxPoint x="66" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RF008-p1-AB-mark" edge="1" parent="1" style="endArrow=none;html=1;strokeColor=#000000;strokeWidth=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1940" y="519" as="sourcePoint" />
+            <mxPoint x="1966" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RF008-p1-e1" edge="1" parent="1" source="RF008-p1-AT" target="RF008-p1-P1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Solicitação do&#10;relatório: período&#10;(data inicial e&#10;final)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF008-p1-e2" edge="1" parent="1" source="RF008-p1-P1" target="RF008-p1-S1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.332;exitY=0;exitDx=0;exitDy=0;entryX=0.361;entryY=1;entryDx=0;entryDy=0;" value="Consulta do período">
+          <mxGeometry relative="1" as="geometry" y="-72" />
+        </mxCell>
+        <mxCell id="RF008-p1-e3" edge="1" parent="1" source="RF008-p1-S1" target="RF008-p1-P1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.639;exitY=1;exitDx=0;exitDy=0;entryX=0.668;entryY=0;entryDx=0;entryDy=0;" value="Vendas do período:&#10;itens, valor total e&#10;vendedor">
+          <mxGeometry relative="1" as="geometry" y="-75" />
+        </mxCell>
+        <mxCell id="RF008-p1-e4" edge="1" parent="1" source="RF008-p1-P1" target="RF008-p1-P2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Vendas do período">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF008-p1-e5" edge="1" parent="1" source="RF008-p1-P2" target="RF008-p1-P3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Vendas do período,&#10;valor total e&#10;produtos mais&#10;vendidos">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF008-p1-e6" edge="1" parent="1" source="RF008-p1-P3" target="RF008-p1-S2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.332;exitY=0;exitDx=0;exitDy=0;entryX=0.361;entryY=1;entryDx=0;entryDy=0;" value="Consulta dados do&#10;vendedor">
+          <mxGeometry relative="1" as="geometry" y="-65" />
+        </mxCell>
+        <mxCell id="RF008-p1-e7" edge="1" parent="1" source="RF008-p1-S2" target="RF008-p1-P3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=0.639;exitY=1;exitDx=0;exitDy=0;entryX=0.668;entryY=0;entryDx=0;entryDy=0;" value="Nome e cargo do&#10;vendedor">
+          <mxGeometry relative="1" as="geometry" y="-59" />
+        </mxCell>
+        <mxCell id="RF008-p1-e8" edge="1" parent="1" source="RF008-p1-P3" target="RF008-p1-P4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Valor total,&#10;produtos mais&#10;vendidos e&#10;desempenho por&#10;funcionário">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="RF008-p1-e9" edge="1" parent="1" source="RF008-p1-P4" target="RF008-p1-AB" style="edgeStyle=orthogonalEdgeStyle;rounded=0;curved=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;strokeColor=#000000;fontColor=#000000;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" value="Relatório de vendas:&#10;valor total,&#10;produtos mais&#10;vendidos e&#10;desempenho">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
