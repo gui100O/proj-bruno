@@ -8,6 +8,11 @@
  * Cada teste executa uma situação e verifica se o resultado
  * obtido corresponde ao resultado esperado.
  *
+ * 
+ * 
+ * Este arquivo reúne simulações de testes de regras de negócio
+ * do sistema de vendas, desenvolvidas em linguagem C.
+ * 
  * @note Os testes simulam regras utilizando variáveis e
  * estruturas condicionais.
  */
