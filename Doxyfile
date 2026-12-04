@@ -1,4 +1,4 @@
-PROJECT_NAME = "Sistema de Testes - Vendas"
+PROJECT_NAME = "Sistema de Vendas para Loja de Roupas"
 
 OUTPUT_DIRECTORY = docs
 
