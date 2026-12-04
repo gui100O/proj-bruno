@@ -165,3 +165,9 @@ Da mesma forma, os casos de teste documentados na planilha ainda não foram exec
 O desenvolvimento deste projeto permite aplicar conceitos de engenharia de software, levantamento de requisitos, gerenciamento de projetos, modelagem de processos, programação estruturada, testes de software, documentação e controle de versão.
 
 A proposta é demonstrar o planejamento e a documentação de um sistema de vendas para uma loja de roupas, utilizando ferramentas e práticas estudadas durante a formação acadêmica.
+
+---
+
+## Histórico de desenvolvimento
+
+A documentação deste projeto também é organizada e mantida por meio da branch `documentacao` do Git.
